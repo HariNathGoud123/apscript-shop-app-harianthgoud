@@ -1,0 +1,163 @@
+.footer {
+  background-color: #000;
+  color: #fff;
+  padding: 40px 20px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  text-align: center;
+}
+
+.footer-top {
+  max-width: 1000px;
+  margin: auto;
+  border-bottom: 1px solid #444;
+  padding-bottom: 30px;
+}
+
+.footer-heading {
+  font-size: 1rem;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.footer-text {
+  font-size: 0.85rem;
+  margin: 10px 0 20px;
+  color: #ccc;
+}
+
+.subscribe {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.subscribe input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #333;
+  outline: none;
+  font-size: 0.85rem;
+}
+
+.subscribe button {
+  background: #111;
+  color: #fff;
+  border: 1px solid #333;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+}
+
+.subscribe button:hover {
+  background: #333;
+}
+
+.contact,
+.currency {
+  font-size: 0.85rem;
+  margin-top: 10px;
+  line-height: 1.5;
+  color: #ccc;
+}
+
+.contact p,
+.currency p {
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.footer-collapsible {
+  max-width: 1000px;
+  margin: 20px auto;
+  border-bottom: 1px solid #333;
+}
+
+.footer-section {
+  border-top: 1px solid #333;
+  padding: 10px 0;
+  text-align: left;
+}
+
+.footer-toggle {
+  background: none;
+  color: #fff;
+  border: none;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.footer-section ul {
+  list-style: none;
+  margin: 10px 0 0;
+  padding-left: 10px;
+}
+
+.footer-section li {
+  color: #ccc;
+  font-size: 0.85rem;
+  margin: 6px 0;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin: 10px 0 0 10px;
+  font-size: 1.2rem;
+}
+
+.footer-bottom {
+  padding-top: 20px;
+  text-align: center;
+}
+
+.accepts {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.payment-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.payment-icons img {
+  height: 25px;
+  width: auto;
+  filter: brightness(0) invert(1);
+}
+
+.copyright {
+  font-size: 0.75rem;
+  color: #999;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .footer-collapsible {
+    display: flex;
+    justify-content: space-around;
+    border-bottom: none;
+  }
+
+  .footer-section {
+    border: none;
+    width: 30%;
+  }
+
+  .footer-toggle span {
+    display: none;
+  }
+
+  .footer-section ul {
+    display: block !important;
+  }
+}
